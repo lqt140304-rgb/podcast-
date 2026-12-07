@@ -1,0 +1,274 @@
+{
+  "slug": "ep01-truong-thanh-im-lang",
+  "title": "Sự thật lặng lẽ về việc trưởng thành — Trích sách Hoàng Tử Bé",
+  "fps": 24,
+  "voiceId": "f9cfb4f0-a9dc-4961-a7dd-8642525755f3",
+  "provider": "minimax",
+  "languageCode": "vi",
+  "introLeadSec": 0.45,
+  "outroHoldSec": 1.4,
+  "scenes": [
+    {
+      "id": "black_film_dust",
+      "type": "solid",
+      "color": "#050707",
+      "brightness": 1.0
+    },
+    {
+      "id": "scene01_window",
+      "type": "image",
+      "src": "episodes/ep01-truong-thanh-im-lang/media/scene01_window.jpg",
+      "brollQuery": "person looking out rainy train window",
+      "motion": "zoomIn",
+      "objectPosition": "35% 45%",
+      "brightness": 0.68
+    },
+    {
+      "id": "paper_book_quote",
+      "type": "paper",
+      "brightness": 0.96
+    },
+    {
+      "id": "scene02_lamp_book",
+      "type": "image",
+      "src": "episodes/ep01-truong-thanh-im-lang/media/scene02_lamp_book.jpg",
+      "brollQuery": "open book warm desk lamp night",
+      "motion": "zoomOut",
+      "objectPosition": "50% 55%",
+      "brightness": 0.72
+    },
+    {
+      "id": "scene03_mug_rain",
+      "type": "image",
+      "src": "episodes/ep01-truong-thanh-im-lang/media/scene03_mug_rain.jpg",
+      "brollQuery": "window frame shadow curtain warm light",
+      "motion": "panRight",
+      "objectPosition": "50% 50%",
+      "brightness": 0.56
+    },
+    {
+      "id": "scene04_head_down",
+      "type": "image",
+      "src": "episodes/ep01-truong-thanh-im-lang/media/scene04_head_down.jpg",
+      "brollQuery": "moody shadowed portrait pensive",
+      "motion": "zoomIn",
+      "objectPosition": "50% 34%",
+      "brightness": 0.62
+    },
+    {
+      "id": "scene05_boy_window",
+      "type": "image",
+      "src": "episodes/ep01-truong-thanh-im-lang/media/scene05_boy_window.jpg",
+      "brollQuery": "dramatic split light dark portrait",
+      "motion": "zoomOut",
+      "objectPosition": "50% 35%",
+      "brightness": 0.78
+    },
+    {
+      "id": "scene06_quiet_corner",
+      "type": "image",
+      "src": "episodes/ep01-truong-thanh-im-lang/media/scene06_quiet_corner.jpg",
+      "brollQuery": "person sitting alone in shadow",
+      "motion": "panLeft",
+      "objectPosition": "30% 60%",
+      "brightness": 0.58
+    },
+    {
+      "id": "scene07_clock_room",
+      "type": "image",
+      "src": "episodes/ep01-truong-thanh-im-lang/media/scene07_clock_room.jpg",
+      "brollQuery": "dramatic architectural shadow stripes",
+      "motion": "drift",
+      "objectPosition": "50% 50%",
+      "brightness": 0.45
+    },
+    {
+      "id": "scene08_calm_hopeful",
+      "type": "image",
+      "src": "episodes/ep01-truong-thanh-im-lang/media/scene08_calm_hopeful.jpg",
+      "brollQuery": "solitary silhouette twilight ocean calm",
+      "motion": "zoomIn",
+      "objectPosition": "50% 55%",
+      "brightness": 0.66
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "sceneId": "black_film_dust",
+      "pattern": "script-glow",
+      "filmBurn": true,
+      "spokenText": "Có một sự thật rất lặng lẽ về việc trưởng thành.",
+      "pauseAfterSec": 0.45,
+      "display": {
+        "lines": ["“Sự thật lặng lẽ về", "việc trưởng thành...”"]
+      }
+    },
+    {
+      "id": "b02",
+      "sceneId": "scene01_window",
+      "pattern": "bold-stacked",
+      "spokenText": "Là càng lớn, ta lại càng ít muốn giải thích.",
+      "pauseAfterSec": 0.30,
+      "display": {
+        "align": "left",
+        "rows": [
+          { "text": "CÀNG LỚN", "color": "white", "italic": true },
+          { "text": "CÀNG ÍT", "color": "amber", "italic": true },
+          { "text": "GIẢI THÍCH...", "color": "amber", "italic": true }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "sceneId": "scene01_window",
+      "pattern": "bold-dots",
+      "spokenText": "Không phải vì hết đau, mà vì mệt thật sự rồi.",
+      "pauseAfterSec": 0.45,
+      "display": {
+        "topWord": "Mệt",
+        "bottomLeft": "THẬT SỰ",
+        "bottomRight": "RỒI",
+        "showDots": true
+      }
+    },
+    {
+      "id": "b04",
+      "sceneId": "paper_book_quote",
+      "pattern": "paper-card",
+      "spokenText": "Trong Hoàng Tử Bé có viết: điều cốt lõi nhất, luôn vô hình trước mắt thường.",
+      "pauseAfterSec": 0.45,
+      "display": {
+        "bookTitle": "Hoàng Tử Bé — Antoine de Saint-Exupéry",
+        "entries": [
+          {
+            "heading": "Chương XXI — Bí mật của Cáo",
+            "body": "Người ta chỉ nhìn rõ bằng trái tim. Điều cốt lõi thì vô hình trước mắt thường...",
+            "highlight": "vô hình trước mắt thường"
+          },
+          {
+            "heading": "Ghi chép bên lề trang sách",
+            "body": "Cũng giống như những nỗi buồn của người trưởng thành, càng nặng lòng lại càng khó gọi thành tên...",
+            "highlight": "nỗi buồn của người trưởng thành"
+          },
+          {
+            "heading": "Một dòng tâm sự lúc nửa đêm",
+            "body": "Không phải mình ổn, chỉ là mình học được cách im lặng...",
+            "highlight": "học được cách im lặng"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "sceneId": "scene02_lamp_book",
+      "pattern": "lower-third-bold",
+      "spokenText": "Hồi còn nhỏ, buồn một chút là ta kể ngay cho cả thế giới nghe.",
+      "pauseAfterSec": 0.30,
+      "display": {
+        "text": "KỂ CHO CẢ THẾ GIỚI"
+      }
+    },
+    {
+      "id": "b06",
+      "sceneId": "scene03_mug_rain",
+      "pattern": "bracket-callout",
+      "spokenText": "Nhưng bước qua tuổi hai mươi, nỗi buồn bỗng có thêm một lớp cửa khóa.",
+      "pauseAfterSec": 0.35,
+      "display": {
+        "smallWord": "BƯỚC",
+        "midWord": "QUA",
+        "topRightWord": "TUỔI",
+        "bracketWord": "[20]"
+      }
+    },
+    {
+      "id": "b07",
+      "sceneId": "scene04_head_down",
+      "pattern": "arc-top",
+      "spokenText": "Ta sợ nói ra rồi, người nghe chỉ gật đầu cho qua.",
+      "pauseAfterSec": 0.45,
+      "display": {
+        "arcText": "CHỈ GẬT ĐẦU CHO QUA"
+      }
+    },
+    {
+      "id": "b08",
+      "sceneId": "scene05_boy_window",
+      "pattern": "split-bracket",
+      "spokenText": "Có những đêm rất dài, cầm điện thoại lên rồi lại đặt xuống.",
+      "pauseAfterSec": 0.30,
+      "display": {
+        "leftTop": "ĐÊM",
+        "leftBracket": "[DÀI]",
+        "rightTop": "RỒI LẠI",
+        "rightBottom": "ĐẶT XUỐNG"
+      }
+    },
+    {
+      "id": "b09",
+      "sceneId": "scene05_boy_window",
+      "pattern": "script-glow",
+      "spokenText": "Bởi trong danh bạ cả trăm người, lại chẳng biết gọi cho ai.",
+      "pauseAfterSec": 0.40,
+      "display": {
+        "lines": ["“chẳng biết gọi cho ai...”"]
+      }
+    },
+    {
+      "id": "b10",
+      "sceneId": "scene06_quiet_corner",
+      "pattern": "bold-right-stack",
+      "spokenText": "Thế là ta tập tự ôm lấy mình, tự vá lại những vết xước âm thầm.",
+      "pauseAfterSec": 0.45,
+      "display": {
+        "smallTop": "TỰ",
+        "bigMid": "VÁ LẠI",
+        "bigBottom": "ÂM THẦM"
+      }
+    },
+    {
+      "id": "b11",
+      "sceneId": "scene07_clock_room",
+      "pattern": "arc-ring",
+      "spokenText": "Dần dần, ai cũng thấy ta trông thật mạnh mẽ và bình thản.",
+      "pauseAfterSec": 0.30,
+      "display": {
+        "topArc": "TRÔNG THẬT MẠNH MẼ",
+        "bottomArc": "VÀ THẬT BÌNH THẢN"
+      }
+    },
+    {
+      "id": "b12",
+      "sceneId": "scene07_clock_room",
+      "pattern": "square-frame-rapid",
+      "spokenText": "Nhưng bên trong, vẫn chỉ là một trái tim đang gồng mình cố gắng.",
+      "pauseAfterSec": 0.40,
+      "display": {
+        "frameWord": "GỒNG MÌNH",
+        "centerWords": ["BÊN TRONG", "VẪN LÀ", "TRÁI TIM", "CỐ GẮNG"]
+      }
+    },
+    {
+      "id": "b13",
+      "sceneId": "scene04_head_down",
+      "pattern": "script-glow",
+      "spokenText": "Đôi khi, được yếu đuối một chút, có thật sự là sai không?",
+      "pauseAfterSec": 0.45,
+      "display": {
+        "lines": ["“được yếu đuối một chút", "có thật sự là sai không?”"]
+      }
+    },
+    {
+      "id": "b14",
+      "sceneId": "scene08_calm_hopeful",
+      "pattern": "script-glow",
+      "fadeOutEnd": true,
+      "spokenText": "Nếu hôm nay bạn thấy mệt, cứ nghỉ một nhịp, không sao cả đâu.",
+      "pauseAfterSec": 0.0,
+      "display": {
+        "lines": ["Cứ nghỉ một nhịp...", "không sao cả đâu!"]
+      }
+    }
+  ]
+}

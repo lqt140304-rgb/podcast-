@@ -12,3 +12,10 @@ Bộ tài liệu phân tích chi tiết video podcast TikTok (`67.20s`, `576×10
 ## Tổng quan 18 khung hình (Storyboard 6×3)
 
 ![Storyboard 6x3](storyboard_all_frames.jpg)
+
+---
+
+## Automated Podcast Studio
+
+Xem **[STUDIO_GUIDE.md](STUDIO_GUIDE.md)** để tạo tập mới, tự động lấy B-roll, tạo giọng Vibi.Pro, render video `1080×1920` và ghép nhạc nền cá nhân (`npm run mix`).
+

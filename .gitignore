@@ -1,0 +1,8 @@
+node_modules/
+.env
+.remotion/
+*.log
+episodes/*/audio/beats/
+episodes/*/audio/voice_raw.wav
+tmp/
+dist/

@@ -1,0 +1,30 @@
+{
+  "name": "tiktok-podcast-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tts": "node scripts/generate-tts.mjs",
+    "broll": "node scripts/fetch-broll.mjs",
+    "render": "node scripts/render-episode.mjs",
+    "mix": "node scripts/mix-bgm.mjs",
+    "studio": "npx remotion studio",
+    "build:ep01": "node scripts/generate-tts.mjs --episode ep01-truong-thanh-im-lang && node scripts/render-episode.mjs --episode ep01-truong-thanh-im-lang"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.1.0",
+    "@fontsource/dancing-script": "^5.1.0",
+    "@fontsource/lora": "^5.1.0",
+    "@fontsource/montserrat": "^5.1.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
