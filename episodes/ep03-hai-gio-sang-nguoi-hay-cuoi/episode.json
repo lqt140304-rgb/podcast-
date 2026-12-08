@@ -1,0 +1,329 @@
+{
+  "slug": "ep03-hai-gio-sang-nguoi-hay-cuoi",
+  "title": "2 giờ sáng — Vì sao những người hay cười nhất lại thường thức khuya nhất?",
+  "fps": 24,
+  "voiceId": "f9cfb4f0-a9dc-4961-a7dd-8642525755f3",
+  "provider": "minimax",
+  "languageCode": "vi",
+  "narrationMode": "continuous",
+  "theme": "midnight-indigo",
+  "brand": {
+    "label": "GÓC TÂM SỰ ĐÊM",
+    "episodeTag": "TẬP 03",
+    "showHeader": true,
+    "showProgressBar": true
+  },
+  "introLeadSec": 0.45,
+  "outroHoldSec": 1.4,
+  "scenes": [
+    {
+      "id": "black_film_dust",
+      "type": "solid",
+      "color": "#05070C",
+      "brightness": 1.0
+    },
+    {
+      "id": "scene01_bokeh_crowd",
+      "type": "image",
+      "src": "episodes/ep03-hai-gio-sang-nguoi-hay-cuoi/media/scene01_bokeh_crowd.jpg",
+      "brollQuery": "night city street lights bokeh crowd",
+      "motion": "zoomIn",
+      "objectPosition": "52% 50%",
+      "brightness": 0.48
+    },
+    {
+      "id": "scene02_rainy_window",
+      "type": "image",
+      "src": "episodes/ep03-hai-gio-sang-nguoi-hay-cuoi/media/scene02_rainy_window.jpg",
+      "brollQuery": "rainy window night city bokeh",
+      "motion": "panRight",
+      "objectPosition": "38% 50%",
+      "brightness": 0.48
+    },
+    {
+      "id": "paper_night_notes",
+      "type": "paper",
+      "brightness": 0.96
+    },
+    {
+      "id": "scene04_midnight_bridge",
+      "type": "image",
+      "src": "episodes/ep03-hai-gio-sang-nguoi-hay-cuoi/media/scene04_midnight_bridge.jpg",
+      "brollQuery": "lonely twilight bridge night water reflection",
+      "motion": "panLeft",
+      "objectPosition": "62% 50%",
+      "brightness": 0.54
+    },
+    {
+      "id": "scene03_lonely_lamp",
+      "type": "image",
+      "src": "episodes/ep03-hai-gio-sang-nguoi-hay-cuoi/media/scene03_lonely_lamp.jpg",
+      "brollQuery": "lonely street lamp night darkness",
+      "motion": "zoomOut",
+      "objectPosition": "28% 48%",
+      "brightness": 0.56
+    },
+    {
+      "id": "scene05_lone_silhouette",
+      "type": "image",
+      "src": "episodes/ep03-hai-gio-sang-nguoi-hay-cuoi/media/scene05_lone_silhouette.jpg",
+      "brollQuery": "person silhouette against night lamp glow",
+      "motion": "zoomIn",
+      "objectPosition": "50% 42%",
+      "brightness": 0.56
+    },
+    {
+      "id": "scene06_moon_halo",
+      "type": "image",
+      "src": "episodes/ep03-hai-gio-sang-nguoi-hay-cuoi/media/scene06_moon_halo.jpg",
+      "brollQuery": "moonlit dark night sky clouds",
+      "motion": "zoomOut",
+      "objectPosition": "100% 48%",
+      "brightness": 0.48
+    },
+    {
+      "id": "scene07_starry_observer",
+      "type": "image",
+      "src": "episodes/ep03-hai-gio-sang-nguoi-hay-cuoi/media/scene07_starry_observer.jpg",
+      "brollQuery": "person silhouette under starry night sky",
+      "motion": "zoomIn",
+      "objectPosition": "34% 55%",
+      "brightness": 0.68
+    },
+    {
+      "id": "scene08_stars_lake",
+      "type": "image",
+      "src": "episodes/ep03-hai-gio-sang-nguoi-hay-cuoi/media/scene08_stars_lake.jpg",
+      "brollQuery": "starry night sky calm lake reflection",
+      "motion": "drift",
+      "objectPosition": "56% 52%",
+      "brightness": 0.66
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "sceneId": "black_film_dust",
+      "pattern": "script-glow",
+      "filmBurn": true,
+      "spokenText": "Bạn có bao giờ tự hỏi, sao người hay cười nhất lại thường thức khuya nhất?",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "lines": [
+          "“Người hay cười nhất...",
+          "sao lại thức khuya nhất?”"
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "sceneId": "scene01_bokeh_crowd",
+      "pattern": "bold-stacked",
+      "spokenText": "Ban ngày, bạn luôn pha trò, làm chỗ dựa bình tĩnh cho mọi người.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "align": "left",
+        "rows": [
+          {
+            "text": "LUÔN PHA TRÒ",
+            "color": "white",
+            "italic": true
+          },
+          {
+            "text": "CHỖ DỰA VỮNG",
+            "color": "amber",
+            "italic": true
+          },
+          {
+            "text": "CHO MỌI NGƯỜI",
+            "color": "amber",
+            "italic": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "sceneId": "scene01_bokeh_crowd",
+      "pattern": "bold-dots",
+      "spokenText": "Mười một giờ đêm, tin nhắn vẫn kèm theo một nụ cười thật tươi.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "topWord": "11 GIỜ",
+        "bottomLeft": "VẪN CƯỜI",
+        "bottomRight": "THẬT TƯƠI",
+        "showDots": true
+      }
+    },
+    {
+      "id": "b04",
+      "sceneId": "scene02_rainy_window",
+      "pattern": "floating-scatter",
+      "spokenText": "Thế nhưng khi thành phố tắt đèn, những suy nghĩ không tên lại ùa về.",
+      "pauseBeforeSec": 0.4,
+      "pauseAfterSec": 0,
+      "display": {
+        "echoWords": [
+          "Mình ổn mà...",
+          "Đừng phiền ai",
+          "Ổn thôi",
+          "Mai lại cười",
+          "Đừng nghĩ nữa"
+        ],
+        "focusTop": "KHI THÀNH PHỐ TẮT ĐÈN",
+        "focusMain": "SUY NGHĨ ÙA VỀ"
+      }
+    },
+    {
+      "id": "b05",
+      "sceneId": "paper_night_notes",
+      "pattern": "paper-card",
+      "spokenText": "Như trang tâm sự ẩn danh lúc hai giờ sáng, chẳng gửi cho ai.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "bookTitle": "Tâm Sự Ẩn Danh · 02:00 AM",
+        "entries": [
+          {
+            "heading": "Người hay lắng nghe mọi người",
+            "body": "Cả ngày giữ nụ cười thật tươi, đến đêm lại chẳng biết kể chuyện mình cho ai...",
+            "highlight": "chẳng biết kể chuyện mình cho ai"
+          },
+          {
+            "heading": "Một ghi chú lúc hai giờ sáng",
+            "body": "Không phải mình thích thức khuya, chỉ là ban đêm không ai hỏi mình có ổn không...",
+            "highlight": "không ai hỏi mình có ổn không"
+          },
+          {
+            "heading": "Dòng nháp chưa từng gửi",
+            "body": "Gồng mình cả ngày đủ mệt rồi, cho mình yếu lòng một chút thôi...",
+            "highlight": "yếu lòng một chút thôi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "sceneId": "scene04_midnight_bridge",
+      "pattern": "typewriter-journal",
+      "spokenText": "Bạn soạn dòng tin, gõ rồi lại xóa, vì sợ làm phiền người khác.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "journalDate": "02:14 AM · TIN NHẮN CHƯA GỬI",
+        "typedText": "“Dạo này mình hơi mệt...” — rồi lại nhấn xóa từng chữ một.",
+        "underlinePhrase": "nhấn xóa từng chữ một"
+      }
+    },
+    {
+      "id": "b07",
+      "sceneId": "scene03_lonely_lamp",
+      "pattern": "lower-third-bold",
+      "spokenText": "Ta quen gật đầu bảo mình ổn, đến mức quên cách cầu cứu.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "text": "QUEN NÓI MÌNH ỔN"
+      }
+    },
+    {
+      "id": "b08",
+      "sceneId": "scene05_lone_silhouette",
+      "pattern": "highlight-sweep",
+      "spokenText": "Bởi thực ra, bạn thức khuya chẳng phải vì khó ngủ, mà vì cần khoảng lặng.",
+      "pauseBeforeSec": 0.35,
+      "pauseAfterSec": 0,
+      "display": {
+        "prefix": "Thức khuya không phải vì khó ngủ, mà vì cần ",
+        "highlightPhrase": "một khoảng lặng",
+        "suffix": " cho riêng mình."
+      }
+    },
+    {
+      "id": "b09",
+      "sceneId": "scene05_lone_silhouette",
+      "pattern": "cinema-letterbox-quote",
+      "spokenText": "Chỉ lúc hai giờ sáng, thế giới mới ngừng bắt bạn phải mạnh mẽ.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "quote": "“Chỉ lúc hai giờ sáng, thế giới mới ngừng bắt bạn phải mạnh mẽ.”",
+        "attribution": "GÓC TÂM SỰ ĐÊM · 02:00 AM"
+      }
+    },
+    {
+      "id": "b10",
+      "sceneId": "scene06_moon_halo",
+      "pattern": "arc-ring",
+      "spokenText": "Trong bóng tối dịu dàng, chẳng ai thấy khi lớp mặt nạ rơi xuống.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "topArc": "KHI LỚP MẶT NẠ",
+        "bottomArc": "DỊU DÀNG RƠI XUỐNG"
+      }
+    },
+    {
+      "id": "b11",
+      "sceneId": "scene06_moon_halo",
+      "pattern": "square-frame-rapid",
+      "spokenText": "Bạn mới được phép mệt, thở dài, và thật lòng với chính mình.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "frameWord": "THÀNH THẬT",
+        "centerWords": [
+          "ĐƯỢC PHÉP",
+          "MỆT MỎI",
+          "THỞ DÀI",
+          "THẬT LÒNG"
+        ]
+      }
+    },
+    {
+      "id": "b12",
+      "sceneId": "scene07_starry_observer",
+      "pattern": "script-glow",
+      "spokenText": "Nhưng bạn ơi, người luôn lắng nghe người khác cũng cần được vỗ về.",
+      "pauseBeforeSec": 0.4,
+      "pauseAfterSec": 0,
+      "display": {
+        "lines": [
+          "“Người hay lắng nghe...",
+          "cũng cần được vỗ về”"
+        ]
+      }
+    },
+    {
+      "id": "b13",
+      "sceneId": "scene07_starry_observer",
+      "pattern": "bold-right-stack",
+      "spokenText": "Bạn đâu cần gồng mình hoàn hảo, mới xứng đáng được thấu hiểu.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "smallTop": "ĐÂU CẦN",
+        "bigMid": "HOÀN HẢO",
+        "bigBottom": "ĐỂ ĐƯỢC HIỂU"
+      }
+    },
+    {
+      "id": "b14",
+      "sceneId": "scene08_stars_lake",
+      "pattern": "script-glow",
+      "fadeOutEnd": true,
+      "spokenText": "Nếu đêm nay đã muộn, hãy đặt áo giáp xuống, ngủ thật yên nhé.",
+      "pauseBeforeSec": 0.45,
+      "pauseAfterSec": 0,
+      "display": {
+        "lines": [
+          "Đặt áo giáp xuống...",
+          "ngủ thật bình yên nhé!"
+        ]
+      }
+    }
+  ]
+}

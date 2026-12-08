@@ -1,0 +1,149 @@
+{
+  "episode": "ep02-rung-na-uy-noi-co-don",
+  "fps": 24,
+  "totalDurationSec": 56.2,
+  "totalFrames": 1349,
+  "audioSrc": "episodes/ep02-rung-na-uy-noi-co-don/audio/voice_master.m4a",
+  "beats": [
+    {
+      "id": "b01",
+      "startSec": 0,
+      "endSec": 4.625,
+      "speechDurationSec": 3.441,
+      "pauseAfterSec": 0,
+      "durationSec": 4.625,
+      "startFrame": 0,
+      "endFrame": 111
+    },
+    {
+      "id": "b02",
+      "startSec": 4.625,
+      "endSec": 8.7083,
+      "speechDurationSec": 3.393,
+      "pauseAfterSec": 0,
+      "durationSec": 4.0833,
+      "startFrame": 111,
+      "endFrame": 209
+    },
+    {
+      "id": "b03",
+      "startSec": 8.7083,
+      "endSec": 16.4167,
+      "speechDurationSec": 7.149,
+      "pauseAfterSec": 0,
+      "durationSec": 7.7084,
+      "startFrame": 209,
+      "endFrame": 394
+    },
+    {
+      "id": "b04",
+      "startSec": 16.4167,
+      "endSec": 20.8333,
+      "speechDurationSec": 3.689,
+      "pauseAfterSec": 0,
+      "durationSec": 4.4166,
+      "startFrame": 394,
+      "endFrame": 500
+    },
+    {
+      "id": "b05",
+      "startSec": 20.8333,
+      "endSec": 24.125,
+      "speechDurationSec": 2.8,
+      "pauseAfterSec": 0,
+      "durationSec": 3.2917,
+      "startFrame": 500,
+      "endFrame": 579
+    },
+    {
+      "id": "b06",
+      "startSec": 24.125,
+      "endSec": 27.625,
+      "speechDurationSec": 2.88,
+      "pauseAfterSec": 0,
+      "durationSec": 3.5,
+      "startFrame": 579,
+      "endFrame": 663
+    },
+    {
+      "id": "b07",
+      "startSec": 27.625,
+      "endSec": 30.4583,
+      "speechDurationSec": 2.243,
+      "pauseAfterSec": 0,
+      "durationSec": 2.8333,
+      "startFrame": 663,
+      "endFrame": 731
+    },
+    {
+      "id": "b08",
+      "startSec": 30.4583,
+      "endSec": 34.6667,
+      "speechDurationSec": 3.44,
+      "pauseAfterSec": 0,
+      "durationSec": 4.2084,
+      "startFrame": 731,
+      "endFrame": 832
+    },
+    {
+      "id": "b09",
+      "startSec": 34.6667,
+      "endSec": 37.7083,
+      "speechDurationSec": 2.481,
+      "pauseAfterSec": 0,
+      "durationSec": 3.0416,
+      "startFrame": 832,
+      "endFrame": 905
+    },
+    {
+      "id": "b10",
+      "startSec": 37.7083,
+      "endSec": 41.375,
+      "speechDurationSec": 2.96,
+      "pauseAfterSec": 0,
+      "durationSec": 3.6667,
+      "startFrame": 905,
+      "endFrame": 993
+    },
+    {
+      "id": "b11",
+      "startSec": 41.375,
+      "endSec": 45,
+      "speechDurationSec": 3.128,
+      "pauseAfterSec": 0,
+      "durationSec": 3.625,
+      "startFrame": 993,
+      "endFrame": 1080
+    },
+    {
+      "id": "b12",
+      "startSec": 45,
+      "endSec": 47.8333,
+      "speechDurationSec": 2.159,
+      "pauseAfterSec": 0,
+      "durationSec": 2.8333,
+      "startFrame": 1080,
+      "endFrame": 1148
+    },
+    {
+      "id": "b13",
+      "startSec": 47.8333,
+      "endSec": 51.4167,
+      "speechDurationSec": 2.909,
+      "pauseAfterSec": 0,
+      "durationSec": 3.5834,
+      "startFrame": 1148,
+      "endFrame": 1234
+    },
+    {
+      "id": "b14",
+      "startSec": 51.4167,
+      "endSec": 56.2,
+      "speechDurationSec": 3.28,
+      "pauseAfterSec": 0,
+      "durationSec": 4.7833,
+      "startFrame": 1234,
+      "endFrame": 1349
+    }
+  ]
+}

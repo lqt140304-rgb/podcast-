@@ -1,11 +1,13 @@
 import React from 'react';
 import { interpolate, random, useCurrentFrame, useVideoConfig } from 'remotion';
 import {
-  COLORS,
+  CHANNEL_BRAND,
   EditorialHeader,
   FRAME,
   MinimalProgressBar,
+  THEME_PALETTES,
 } from '../config/brand';
+import { BrandConfig, ThemeName } from '../types/episode';
 
 interface SquircleStageProps {
   children: React.ReactNode;
@@ -13,6 +15,9 @@ interface SquircleStageProps {
   isPaper?: boolean;
   filmBurn?: boolean;
   beatSeed?: string;
+  theme?: ThemeName;
+  brand?: BrandConfig;
+  lightLeakIntensity?: number;
 }
 
 export const SquircleStage: React.FC<SquircleStageProps> = ({
@@ -21,9 +26,13 @@ export const SquircleStage: React.FC<SquircleStageProps> = ({
   isPaper = false,
   filmBurn = false,
   beatSeed = 'ep01',
+  theme = 'vintage-teal',
+  brand = CHANNEL_BRAND,
+  lightLeakIntensity = 0,
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
+  const palette = THEME_PALETTES[theme] || THEME_PALETTES['vintage-teal'];
 
   // Step grain seed every 2 frames for subtle 12fps analog film grain feel
   const grainFrame = Math.floor(frame / 2);
@@ -42,12 +51,12 @@ export const SquircleStage: React.FC<SquircleStageProps> = ({
         position: 'relative',
         width: '100%',
         height: '100%',
-        backgroundColor: COLORS.bgBlack,
+        backgroundColor: palette.bgBlack,
         overflow: 'hidden',
       }}
     >
-      {/* Original Literary Header in upper cinema margin */}
-      <EditorialHeader />
+      {/* Original Literary/Night Header in upper cinema margin */}
+      <EditorialHeader brand={brand} palette={palette} />
 
       {/* Editorial Cinema Window Container */}
       <div
@@ -58,8 +67,8 @@ export const SquircleStage: React.FC<SquircleStageProps> = ({
           width: FRAME.width,
           height: FRAME.height,
           borderRadius: FRAME.borderRadius,
-          border: '1.5px solid rgba(240, 201, 117, 0.28)',
-          boxShadow: '0 0 60px rgba(240, 201, 117, 0.06)',
+          border: `1.5px solid ${palette.hairline}`,
+          boxShadow: `0 0 60px ${palette.glowSecondaryRgba}`,
           overflow: 'hidden',
           backgroundColor: '#050707',
           transform: 'translateZ(0)',
@@ -68,15 +77,14 @@ export const SquircleStage: React.FC<SquircleStageProps> = ({
         {/* Base visual media / paper card */}
         {children}
 
-        {/* Vintage Teal-Amber Color Grade + Soft Vignette */}
+        {/* Theme Color Grade + Soft Vignette */}
         {!isPaper ? (
           <>
             <div
               style={{
                 position: 'absolute',
                 inset: 0,
-                background:
-                  'linear-gradient(155deg, rgba(16, 48, 46, 0.34) 0%, rgba(18, 22, 20, 0.14) 48%, rgba(72, 46, 18, 0.24) 100%)',
+                background: palette.washGradient,
                 mixBlendMode: 'multiply',
                 pointerEvents: 'none',
               }}
@@ -86,7 +94,7 @@ export const SquircleStage: React.FC<SquircleStageProps> = ({
                 position: 'absolute',
                 inset: 0,
                 background:
-                  'radial-gradient(circle at 50% 44%, rgba(255, 198, 92, 0.08) 0%, rgba(0, 0, 0, 0.18) 58%, rgba(0, 0, 0, 0.78) 100%)',
+                  'radial-gradient(circle at 50% 44%, rgba(255, 198, 92, 0.07) 0%, rgba(0, 0, 0, 0.18) 58%, rgba(0, 0, 0, 0.78) 100%)',
                 pointerEvents: 'none',
               }}
             />
@@ -98,6 +106,20 @@ export const SquircleStage: React.FC<SquircleStageProps> = ({
               inset: 0,
               background:
                 'radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0) 58%, rgba(28, 20, 14, 0.36) 100%)',
+              pointerEvents: 'none',
+            }}
+          />
+        )}
+
+        {/* Brief soft film light-leak sheen on scene transitions */}
+        {lightLeakIntensity > 0.01 && !isPaper && (
+          <div
+            style={{
+              position: 'absolute',
+              inset: 0,
+              opacity: lightLeakIntensity,
+              background: `radial-gradient(circle at 82% 24%, ${palette.glowRgba} 0%, rgba(0, 0, 0, 0) 62%)`,
+              mixBlendMode: 'screen',
               pointerEvents: 'none',
             }}
           />
@@ -121,16 +143,18 @@ export const SquircleStage: React.FC<SquircleStageProps> = ({
                 width: 44,
                 height: 760,
                 background:
-                  'linear-gradient(180deg, rgba(255,70,40,0) 0%, rgba(255,80,45,0.16) 35%, rgba(65,220,200,0.14) 72%, rgba(0,0,0,0) 100%)',
+                  theme === 'midnight-indigo'
+                    ? 'linear-gradient(180deg, rgba(110,160,255,0) 0%, rgba(141,180,226,0.18) 35%, rgba(245,216,142,0.12) 72%, rgba(0,0,0,0) 100%)'
+                    : 'linear-gradient(180deg, rgba(255,70,40,0) 0%, rgba(255,80,45,0.16) 35%, rgba(65,220,200,0.14) 72%, rgba(0,0,0,0) 100%)',
                 filter: 'blur(18px)',
               }}
             />
             {[
-              { x: 112, y: 740, w: 20, h: 26, c: '#7FFFD4', rot: 14 },
-              { x: 405, y: 920, w: 14, h: 20, c: '#72F5DC', rot: -18 },
-              { x: 245, y: 470, w: 11, h: 11, c: '#9CEEE0', rot: 8 },
+              { x: 112, y: 740, w: 20, h: 26, c: theme === 'midnight-indigo' ? '#9CC4F8' : '#7FFFD4', rot: 14 },
+              { x: 405, y: 920, w: 14, h: 20, c: theme === 'midnight-indigo' ? '#B8D4F6' : '#72F5DC', rot: -18 },
+              { x: 245, y: 470, w: 11, h: 11, c: '#F5D88E', rot: 8 },
               { x: 640, y: 215, w: 10, h: 14, c: '#F8A47C', rot: 22 },
-              { x: 785, y: 810, w: 10, h: 13, c: '#7BE8D6', rot: -10 },
+              { x: 785, y: 810, w: 10, h: 13, c: theme === 'midnight-indigo' ? '#8DB4E2' : '#7BE8D6', rot: -10 },
             ].map((speck, idx) => {
               const drift = Math.sin(frame * 0.25 + idx * 1.7) * 8;
               const vis = random(`${beatSeed}-dust-${grainFrame}-${idx}`) > 0.28 ? 0.8 : 0.22;
@@ -190,6 +214,8 @@ export const SquircleStage: React.FC<SquircleStageProps> = ({
         progress={progress}
         currentSec={frame / fps}
         totalSec={durationInFrames / fps}
+        brand={brand}
+        palette={palette}
       />
     </div>
   );

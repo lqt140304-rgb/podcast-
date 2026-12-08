@@ -1,6 +1,15 @@
 export type SceneType = 'solid' | 'image' | 'video' | 'paper';
 export type MotionType = 'zoomIn' | 'zoomOut' | 'panLeft' | 'panRight' | 'drift';
 
+export type ThemeName = 'vintage-teal' | 'sepia-cinema' | 'midnight-indigo';
+
+export interface BrandConfig {
+  label: string;
+  episodeTag: string;
+  showHeader?: boolean;
+  showProgressBar?: boolean;
+}
+
 export interface SceneDef {
   id: string;
   type: SceneType;
@@ -23,7 +32,11 @@ export type BeatPattern =
   | 'split-bracket'
   | 'bold-right-stack'
   | 'arc-ring'
-  | 'square-frame-rapid';
+  | 'square-frame-rapid'
+  | 'typewriter-journal'
+  | 'cinema-letterbox-quote'
+  | 'floating-scatter'
+  | 'highlight-sweep';
 
 export interface PaperEntry {
   heading: string;
@@ -64,6 +77,18 @@ export interface BeatDisplay {
   bottomArc?: string;
   frameWord?: string;
   centerWords?: string[];
+  // New creative pattern fields
+  journalDate?: string;
+  typedText?: string;
+  underlinePhrase?: string;
+  quote?: string;
+  attribution?: string;
+  echoWords?: string[];
+  focusTop?: string;
+  focusMain?: string;
+  prefix?: string;
+  highlightPhrase?: string;
+  suffix?: string;
 }
 
 export interface BeatDef {
@@ -71,6 +96,7 @@ export interface BeatDef {
   sceneId: string;
   pattern: BeatPattern;
   spokenText: string;
+  pauseBeforeSec?: number;
   pauseAfterSec?: number;
   filmBurn?: boolean;
   fadeOutEnd?: boolean;
@@ -84,6 +110,9 @@ export interface EpisodeDef {
   voiceId: string;
   provider: string;
   languageCode: string;
+  narrationMode?: 'continuous' | 'per-beat';
+  theme?: ThemeName;
+  brand?: BrandConfig;
   introLeadSec: number;
   outroHoldSec: number;
   scenes: SceneDef[];

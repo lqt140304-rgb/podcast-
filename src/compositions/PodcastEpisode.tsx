@@ -4,6 +4,7 @@ import { KineticTypography } from '../components/KineticTypography';
 import { PaperExcerptCard } from '../components/PaperExcerptCard';
 import { SceneMedia } from '../components/SceneMedia';
 import { SquircleStage } from '../components/SquircleStage';
+import { THEME_PALETTES } from '../config/brand';
 import { PodcastEpisodeProps } from '../types/episode';
 
 interface SceneSpan {
@@ -14,6 +15,7 @@ interface SceneSpan {
 
 export const PodcastEpisode: React.FC<PodcastEpisodeProps> = ({ episode, timeline }) => {
   const frame = useCurrentFrame();
+  const palette = THEME_PALETTES[episode.theme || 'vintage-teal'] || THEME_PALETTES['vintage-teal'];
 
   const timelineMap = useMemo(() => {
     const map = new Map<string, (typeof timeline.beats)[number]>();
@@ -38,7 +40,6 @@ export const PodcastEpisode: React.FC<PodcastEpisodeProps> = ({ episode, timelin
       const beat = episode.beats[i];
       const tb = timelineMap.get(beat.id);
       if (!tb) continue;
-      // Cover intro lead frames on beat 0
       const startFrame = i === 0 ? 0 : tb.startFrame;
       const endFrame = tb.endFrame;
       const last = spans[spans.length - 1];
@@ -66,11 +67,22 @@ export const PodcastEpisode: React.FC<PodcastEpisodeProps> = ({ episode, timelin
 
   const activeBeat = episode.beats[activeBeatIndex];
   const activeScene = activeBeat ? sceneMap.get(activeBeat.sceneId) : undefined;
-  const activePaperSpan = sceneSpans.find(
+  const activeSceneSpan = sceneSpans.find(
     (sp) => activeBeat && sp.sceneId === activeBeat.sceneId && frame >= sp.startFrame && frame < sp.endFrame
   );
 
-  // Subtle fade to black over final 0.8s (19 frames @ 24fps)
+  // Brief soft light-leak sheen across the first 10 frames of non-opening scene cuts
+  const lightLeakIntensity =
+    activeSceneSpan && activeSceneSpan.startFrame > 0 && activeScene?.type !== 'paper'
+      ? interpolate(
+          frame - activeSceneSpan.startFrame,
+          [0, 4, 11],
+          [0, 0.22, 0],
+          { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
+        )
+      : 0;
+
+  // Subtle fade to black over final 0.8s
   const outroFadeStart = Math.max(0, timeline.totalFrames - Math.round(timeline.fps * 0.8));
   const outroBlackOpacity = interpolate(
     frame,
@@ -87,6 +99,9 @@ export const PodcastEpisode: React.FC<PodcastEpisodeProps> = ({ episode, timelin
         isPaper={activeScene?.type === 'paper'}
         filmBurn={Boolean(activeBeat?.filmBurn)}
         beatSeed={activeBeat?.id || 'ep'}
+        theme={episode.theme}
+        brand={episode.brand}
+        lightLeakIntensity={lightLeakIntensity}
         overlayChildren={episode.beats.map((beat, idx) => {
           const tb = timelineMap.get(beat.id);
           if (!tb) return null;
@@ -94,7 +109,12 @@ export const PodcastEpisode: React.FC<PodcastEpisodeProps> = ({ episode, timelin
           const dur = Math.max(1, tb.endFrame - startFrame);
           return (
             <Sequence key={beat.id} from={startFrame} durationInFrames={dur} layout="none">
-              <KineticTypography beat={beat} startFrame={startFrame} endFrame={tb.endFrame} />
+              <KineticTypography
+                beat={beat}
+                startFrame={startFrame}
+                endFrame={tb.endFrame}
+                palette={palette}
+              />
             </Sequence>
           );
         })}
@@ -115,8 +135,9 @@ export const PodcastEpisode: React.FC<PodcastEpisodeProps> = ({ episode, timelin
                 <PaperExcerptCard
                   bookTitle={activeBeat?.display.bookTitle}
                   entries={activeBeat?.display.entries || []}
-                  startFrame={activePaperSpan?.startFrame ?? span.startFrame}
-                  endFrame={activePaperSpan?.endFrame ?? span.endFrame}
+                  startFrame={activeSceneSpan?.startFrame ?? span.startFrame}
+                  endFrame={activeSceneSpan?.endFrame ?? span.endFrame}
+                  palette={palette}
                 />
               </Sequence>
             );
@@ -139,7 +160,6 @@ export const PodcastEpisode: React.FC<PodcastEpisodeProps> = ({ episode, timelin
         })}
       </SquircleStage>
 
-      {/* Final smooth fade to black */}
       {outroBlackOpacity > 0 && (
         <div
           style={{

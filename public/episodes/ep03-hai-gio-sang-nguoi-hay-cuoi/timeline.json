@@ -1,0 +1,149 @@
+{
+  "episode": "ep03-hai-gio-sang-nguoi-hay-cuoi",
+  "fps": 24,
+  "totalDurationSec": 63.6,
+  "totalFrames": 1527,
+  "audioSrc": "episodes/ep03-hai-gio-sang-nguoi-hay-cuoi/audio/voice_master.m4a",
+  "beats": [
+    {
+      "id": "b01",
+      "startSec": 0,
+      "endSec": 4.8333,
+      "speechDurationSec": 3.757,
+      "pauseAfterSec": 0,
+      "durationSec": 4.8333,
+      "startFrame": 0,
+      "endFrame": 116
+    },
+    {
+      "id": "b02",
+      "startSec": 4.8333,
+      "endSec": 9.0417,
+      "speechDurationSec": 3.81,
+      "pauseAfterSec": 0,
+      "durationSec": 4.2084,
+      "startFrame": 116,
+      "endFrame": 217
+    },
+    {
+      "id": "b03",
+      "startSec": 9.0417,
+      "endSec": 13.375,
+      "speechDurationSec": 3.52,
+      "pauseAfterSec": 0,
+      "durationSec": 4.3333,
+      "startFrame": 217,
+      "endFrame": 321
+    },
+    {
+      "id": "b04",
+      "startSec": 13.375,
+      "endSec": 18.0833,
+      "speechDurationSec": 3.844,
+      "pauseAfterSec": 0,
+      "durationSec": 4.7083,
+      "startFrame": 321,
+      "endFrame": 434
+    },
+    {
+      "id": "b05",
+      "startSec": 18.0833,
+      "endSec": 22,
+      "speechDurationSec": 3.378,
+      "pauseAfterSec": 0,
+      "durationSec": 3.9167,
+      "startFrame": 434,
+      "endFrame": 528
+    },
+    {
+      "id": "b06",
+      "startSec": 22,
+      "endSec": 27.2083,
+      "speechDurationSec": 4.481,
+      "pauseAfterSec": 0,
+      "durationSec": 5.2083,
+      "startFrame": 528,
+      "endFrame": 653
+    },
+    {
+      "id": "b07",
+      "startSec": 27.2083,
+      "endSec": 31.3333,
+      "speechDurationSec": 3.362,
+      "pauseAfterSec": 0,
+      "durationSec": 4.125,
+      "startFrame": 653,
+      "endFrame": 752
+    },
+    {
+      "id": "b08",
+      "startSec": 31.3333,
+      "endSec": 36.75,
+      "speechDurationSec": 4.564,
+      "pauseAfterSec": 0,
+      "durationSec": 5.4167,
+      "startFrame": 752,
+      "endFrame": 882
+    },
+    {
+      "id": "b09",
+      "startSec": 36.75,
+      "endSec": 40.8333,
+      "speechDurationSec": 3.363,
+      "pauseAfterSec": 0,
+      "durationSec": 4.0833,
+      "startFrame": 882,
+      "endFrame": 980
+    },
+    {
+      "id": "b10",
+      "startSec": 40.8333,
+      "endSec": 45.125,
+      "speechDurationSec": 3.685,
+      "pauseAfterSec": 0,
+      "durationSec": 4.2917,
+      "startFrame": 980,
+      "endFrame": 1083
+    },
+    {
+      "id": "b11",
+      "startSec": 45.125,
+      "endSec": 49.9583,
+      "speechDurationSec": 4.048,
+      "pauseAfterSec": 0,
+      "durationSec": 4.8333,
+      "startFrame": 1083,
+      "endFrame": 1199
+    },
+    {
+      "id": "b12",
+      "startSec": 49.9583,
+      "endSec": 54.2083,
+      "speechDurationSec": 3.843,
+      "pauseAfterSec": 0,
+      "durationSec": 4.25,
+      "startFrame": 1199,
+      "endFrame": 1301
+    },
+    {
+      "id": "b13",
+      "startSec": 54.2083,
+      "endSec": 58.375,
+      "speechDurationSec": 3.44,
+      "pauseAfterSec": 0,
+      "durationSec": 4.1667,
+      "startFrame": 1301,
+      "endFrame": 1401
+    },
+    {
+      "id": "b14",
+      "startSec": 58.375,
+      "endSec": 63.6,
+      "speechDurationSec": 3.694,
+      "pauseAfterSec": 0,
+      "durationSec": 5.225,
+      "startFrame": 1401,
+      "endFrame": 1527
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "slug": "ep02-rung-na-uy-noi-co-don",
+  "title": "Ký ức và những mảnh ghép dịu dàng — Trích sách Rừng Na Uy",
+  "fps": 24,
+  "voiceId": "f9cfb4f0-a9dc-4961-a7dd-8642525755f3",
+  "provider": "minimax",
+  "languageCode": "vi",
+  "narrationMode": "continuous",
+  "theme": "sepia-cinema",
+  "brand": {
+    "label": "TRANG SÁCH ĐÊM",
+    "episodeTag": "TẬP 02",
+    "showHeader": true,
+    "showProgressBar": true
+  },
+  "introLeadSec": 0.45,
+  "outroHoldSec": 1.4,
+  "scenes": [
+    {
+      "id": "black_film_dust",
+      "type": "solid",
+      "color": "#050707",
+      "brightness": 1.0
+    },
+    {
+      "id": "scene01_autumn_mist",
+      "type": "image",
+      "src": "episodes/ep02-rung-na-uy-noi-co-don/media/scene01_autumn_mist.jpg",
+      "brollQuery": "autumn forest mist",
+      "motion": "zoomIn",
+      "objectPosition": "54% 55%",
+      "brightness": 0.56
+    },
+    {
+      "id": "scene02_cafe_window",
+      "type": "image",
+      "src": "episodes/ep02-rung-na-uy-noi-co-don/media/scene02_cafe_window.jpg",
+      "brollQuery": "cafe window night bokeh",
+      "motion": "panRight",
+      "objectPosition": "32% 45%",
+      "brightness": 0.60
+    },
+    {
+      "id": "paper_norwegian_wood",
+      "type": "paper",
+      "brightness": 0.96
+    },
+    {
+      "id": "scene03_coffee_bar",
+      "type": "image",
+      "src": "episodes/ep02-rung-na-uy-noi-co-don/media/scene03_coffee_bar.jpg",
+      "brollQuery": "dark coffee bar quiet cafe",
+      "motion": "zoomOut",
+      "objectPosition": "56% 50%",
+      "brightness": 0.64
+    },
+    {
+      "id": "scene04_rain_puddle",
+      "type": "image",
+      "src": "episodes/ep02-rung-na-uy-noi-co-don/media/scene04_rain_puddle.jpg",
+      "brollQuery": "rain puddle streetlight night",
+      "motion": "drift",
+      "objectPosition": "50% 58%",
+      "brightness": 0.58
+    },
+    {
+      "id": "scene05_open_book",
+      "type": "image",
+      "src": "episodes/ep02-rung-na-uy-noi-co-don/media/scene05_open_book.jpg",
+      "brollQuery": "vintage open book pages",
+      "motion": "zoomIn",
+      "objectPosition": "55% 65%",
+      "brightness": 0.50
+    },
+    {
+      "id": "scene06_lamp_books",
+      "type": "image",
+      "src": "episodes/ep02-rung-na-uy-noi-co-don/media/scene06_lamp_books.jpg",
+      "brollQuery": "warm reading lamp vintage books",
+      "motion": "zoomOut",
+      "objectPosition": "52% 48%",
+      "brightness": 0.66
+    },
+    {
+      "id": "scene07_autumn_road",
+      "type": "image",
+      "src": "episodes/ep02-rung-na-uy-noi-co-don/media/scene07_autumn_road.jpg",
+      "brollQuery": "lonely autumn forest path",
+      "motion": "zoomIn",
+      "objectPosition": "50% 50%",
+      "brightness": 0.62
+    },
+    {
+      "id": "scene08_dusk_pier",
+      "type": "image",
+      "src": "episodes/ep02-rung-na-uy-noi-co-don/media/scene08_dusk_pier.jpg",
+      "brollQuery": "solitary wooden pier dusk calm",
+      "motion": "zoomIn",
+      "objectPosition": "50% 62%",
+      "brightness": 0.55
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "sceneId": "black_film_dust",
+      "pattern": "script-glow",
+      "filmBurn": true,
+      "spokenText": "Bạn có bao giờ nghe một bản nhạc cũ, rồi thấy cả mùa thu ùa về?",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "lines": ["“Nghe một bản nhạc cũ,", "thấy cả mùa thu ùa về...”"]
+      }
+    },
+    {
+      "id": "b02",
+      "sceneId": "scene01_autumn_mist",
+      "pattern": "typewriter-journal",
+      "spokenText": "Có những người đã đi qua đời ta, nhưng chưa từng thật sự rời đi.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "journalDate": "TRANG SÁCH ĐÊM  ·  MỘT CHIỀU THU",
+        "typedText": "Có những người đã đi qua đời ta, nhưng chưa từng thật sự rời đi.",
+        "underlinePhrase": "chưa từng thật sự rời đi"
+      }
+    },
+    {
+      "id": "b03",
+      "sceneId": "scene02_cafe_window",
+      "pattern": "cinema-letterbox-quote",
+      "spokenText": "Trong Rừng Na Uy có câu: ký ức là thứ sưởi ấm ta từ bên trong, nhưng cũng là thứ âm thầm chia cắt ta thành nhiều mảnh.",
+      "pauseBeforeSec": 0.4,
+      "pauseAfterSec": 0,
+      "display": {
+        "quote": "“Ký ức là thứ sưởi ấm ta từ bên trong, nhưng cũng là thứ âm thầm chia cắt ta thành nhiều mảnh.”",
+        "attribution": "HARUKI MURAKAMI  ·  RỪNG NA UY"
+      }
+    },
+    {
+      "id": "b04",
+      "sceneId": "paper_norwegian_wood",
+      "pattern": "paper-card",
+      "spokenText": "Bởi người từng thương và mùa cũ vẫn nằm lại trong những điều rất khẽ.",
+      "pauseBeforeSec": 0.35,
+      "pauseAfterSec": 0,
+      "display": {
+        "bookTitle": "Rừng Na Uy — Haruki Murakami",
+        "entries": [
+          {
+            "heading": "Trích đoạn về Ký ức",
+            "body": "Ký ức là thứ sưởi ấm ta từ bên trong, nhưng cũng là thứ âm thầm chia cắt ta thành nhiều mảnh...",
+            "highlight": "sưởi ấm ta từ bên trong"
+          },
+          {
+            "heading": "Ghi chú bên lề trang sách",
+            "body": "Những người ta từng thương và những mùa ta đi qua vẫn lặng lẽ ở lại trong từng khoảnh khắc bình dị nhất...",
+            "highlight": "lặng lẽ ở lại"
+          },
+          {
+            "heading": "Một đêm đọc lại trang cũ",
+            "body": "Càng trưởng thành, ta càng nhận ra có những nỗi nhớ không cần gọi thành tên...",
+            "highlight": "không cần gọi thành tên"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "sceneId": "scene03_coffee_bar",
+      "pattern": "split-bracket",
+      "spokenText": "Là bản nhạc cũ giữa quán cà phê vắng một chiều muộn.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "leftTop": "NHẠC",
+        "leftBracket": "[CŨ]",
+        "rightTop": "CHIỀU",
+        "rightBottom": "QUÁN VẮNG"
+      }
+    },
+    {
+      "id": "b06",
+      "sceneId": "scene04_rain_puddle",
+      "pattern": "arc-top",
+      "spokenText": "Là cơn mưa thu bất chợt khiến bước chân bỗng chùng lại.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "arcText": "CƠN MƯA THU BẤT CHỢT"
+      }
+    },
+    {
+      "id": "b07",
+      "sceneId": "scene05_open_book",
+      "pattern": "lower-third-bold",
+      "spokenText": "Hay góc trang sách gấp vội từ nhiều năm trước.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "text": "GÓC SÁCH GẤP VỘI"
+      }
+    },
+    {
+      "id": "b08",
+      "sceneId": "scene06_lamp_books",
+      "pattern": "floating-scatter",
+      "spokenText": "Mỗi mảnh nhỏ chạm vào, vừa dịu dàng vừa nhói lòng.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "echoWords": [
+          "bản nhạc cũ",
+          "mùa thu năm ấy",
+          "mưa rơi",
+          "trang sách gấp",
+          "một chiều muộn"
+        ],
+        "focusTop": "MỖI MẢNH NHỎ",
+        "focusMain": "VỪA DỊU DÀNG VỪA NHÓI LÒNG"
+      }
+    },
+    {
+      "id": "b09",
+      "sceneId": "scene06_lamp_books",
+      "pattern": "bold-stacked",
+      "spokenText": "Có lúc ta muốn xóa sạch để lòng nhẹ đi.",
+      "pauseBeforeSec": 0.4,
+      "pauseAfterSec": 0,
+      "display": {
+        "align": "left",
+        "rows": [
+          { "text": "CÓ LÚC", "color": "white", "italic": true },
+          { "text": "MUỐN XÓA SẠCH", "color": "amber", "italic": true },
+          { "text": "ĐỂ LÒNG NHẸ ĐI...", "color": "amber", "italic": true }
+        ]
+      }
+    },
+    {
+      "id": "b10",
+      "sceneId": "scene07_autumn_road",
+      "pattern": "bracket-callout",
+      "spokenText": "Nhưng càng cố quên, nỗi nhớ lại càng sâu hơn.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "smallWord": "CÀNG",
+        "midWord": "CỐ QUÊN",
+        "topRightWord": "CÀNG",
+        "bracketWord": "[SÂU]"
+      }
+    },
+    {
+      "id": "b11",
+      "sceneId": "scene02_cafe_window",
+      "pattern": "highlight-sweep",
+      "spokenText": "Hóa ra, ta chẳng cần xóa bỏ những ngày đã cũ.",
+      "pauseBeforeSec": 0.4,
+      "pauseAfterSec": 0,
+      "display": {
+        "prefix": "Hóa ra, ta ",
+        "highlightPhrase": "chẳng cần xóa bỏ",
+        "suffix": " những ngày đã cũ."
+      }
+    },
+    {
+      "id": "b12",
+      "sceneId": "scene07_autumn_road",
+      "pattern": "bold-right-stack",
+      "spokenText": "Chỉ cần học cách mang theo chúng thật khẽ.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "smallTop": "HỌC CÁCH",
+        "bigMid": "MANG THEO",
+        "bigBottom": "THẬT KHẼ"
+      }
+    },
+    {
+      "id": "b13",
+      "sceneId": "scene08_dusk_pier",
+      "pattern": "script-glow",
+      "spokenText": "Và rồi, ta biết ơn vì quãng đời dịu dàng ấy.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "lines": ["“biết ơn vì một quãng đời", "dịu dàng như thế...”"]
+      }
+    },
+    {
+      "id": "b14",
+      "sceneId": "scene08_dusk_pier",
+      "pattern": "script-glow",
+      "fadeOutEnd": true,
+      "spokenText": "Nhẹ nhàng cất giữ hồi ức, rồi bước tiếp về phía trước.",
+      "pauseBeforeSec": 0,
+      "pauseAfterSec": 0,
+      "display": {
+        "lines": ["Cất giữ hồi ức thật khẽ,", "rồi nhẹ nhàng bước tiếp."]
+      }
+    }
+  ]
+}

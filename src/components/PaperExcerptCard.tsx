@@ -1,6 +1,6 @@
 import React from 'react';
 import { interpolate, useCurrentFrame } from 'remotion';
-import { COLORS, FONTS } from '../config/brand';
+import { FONTS, THEME_PALETTES, ThemePalette } from '../config/brand';
 import { PaperEntry } from '../types/episode';
 
 interface PaperExcerptCardProps {
@@ -8,9 +8,10 @@ interface PaperExcerptCardProps {
   entries: PaperEntry[];
   startFrame: number;
   endFrame: number;
+  palette?: ThemePalette;
 }
 
-function renderHighlightedText(text: string, highlight?: string) {
+function renderHighlightedText(text: string, highlight?: string, inkColor?: string) {
   if (!highlight) return text;
   const idx = text.indexOf(highlight);
   if (idx === -1) return text;
@@ -19,7 +20,7 @@ function renderHighlightedText(text: string, highlight?: string) {
   return (
     <>
       {before}
-      <strong style={{ fontWeight: 700, color: '#221814' }}>{highlight}</strong>
+      <strong style={{ fontWeight: 700, color: inkColor || '#221814' }}>{highlight}</strong>
       {after}
     </>
   );
@@ -30,6 +31,7 @@ export const PaperExcerptCard: React.FC<PaperExcerptCardProps> = ({
   entries,
   startFrame,
   endFrame,
+  palette = THEME_PALETTES['vintage-teal'],
 }) => {
   const localFrame = useCurrentFrame();
   const dur = Math.max(1, endFrame - startFrame);
@@ -46,7 +48,7 @@ export const PaperExcerptCard: React.FC<PaperExcerptCardProps> = ({
       style={{
         position: 'absolute',
         inset: 0,
-        backgroundColor: COLORS.paper,
+        backgroundColor: palette.paper,
         opacity: fadeIn,
         overflow: 'hidden',
       }}
@@ -56,12 +58,11 @@ export const PaperExcerptCard: React.FC<PaperExcerptCardProps> = ({
         style={{
           position: 'absolute',
           inset: 0,
-          background:
-            'radial-gradient(circle at 48% 50%, #F6ECDA 0%, #F1E6D2 55%, #DFCEB0 100%)',
+          background: `radial-gradient(circle at 48% 50%, ${palette.paper} 0%, ${palette.paper} 55%, ${palette.paperEdge} 100%)`,
         }}
       />
 
-      {/* Tilted -3.2deg book excerpts block with generous left/right padding so zero text clips */}
+      {/* Tilted -3.2deg book excerpts block with generous left/right padding */}
       <div
         style={{
           position: 'absolute',
@@ -82,7 +83,8 @@ export const PaperExcerptCard: React.FC<PaperExcerptCardProps> = ({
               fontWeight: 600,
               letterSpacing: '0.06em',
               textTransform: 'uppercase',
-              color: 'rgba(92, 77, 66, 0.75)',
+              color: palette.paperSubtle,
+              opacity: 0.78,
               marginBottom: -20,
             }}
           >
@@ -106,7 +108,7 @@ export const PaperExcerptCard: React.FC<PaperExcerptCardProps> = ({
                 fontSize: 34,
                 fontWeight: 700,
                 lineHeight: 1.24,
-                color: COLORS.paperHeading,
+                color: palette.paperHeading,
               }}
             >
               {entry.heading}
@@ -117,16 +119,16 @@ export const PaperExcerptCard: React.FC<PaperExcerptCardProps> = ({
                 fontSize: 26,
                 fontWeight: 400,
                 lineHeight: 1.48,
-                color: COLORS.paperSubtle,
+                color: palette.paperSubtle,
               }}
             >
-              {renderHighlightedText(entry.body, entry.highlight)}
+              {renderHighlightedText(entry.body, entry.highlight, palette.paperInk)}
             </div>
           </div>
         ))}
       </div>
 
-      {/* Authentic top/bottom tilt-shift cream haze */}
+      {/* Authentic top/bottom tilt-shift haze matching paper tone */}
       <div
         style={{
           position: 'absolute',
@@ -134,8 +136,7 @@ export const PaperExcerptCard: React.FC<PaperExcerptCardProps> = ({
           left: 0,
           right: 0,
           height: 200,
-          background:
-            'linear-gradient(180deg, rgba(235, 221, 194, 0.92) 0%, rgba(235, 221, 194, 0) 100%)',
+          background: `linear-gradient(180deg, ${palette.paperEdge} 0%, rgba(235, 221, 194, 0) 100%)`,
           pointerEvents: 'none',
         }}
       />
@@ -146,8 +147,7 @@ export const PaperExcerptCard: React.FC<PaperExcerptCardProps> = ({
           left: 0,
           right: 0,
           height: 220,
-          background:
-            'linear-gradient(0deg, rgba(235, 221, 194, 0.94) 0%, rgba(235, 221, 194, 0) 100%)',
+          background: `linear-gradient(0deg, ${palette.paperEdge} 0%, rgba(235, 221, 194, 0) 100%)`,
           pointerEvents: 'none',
         }}
       />

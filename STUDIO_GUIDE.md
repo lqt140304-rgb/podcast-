@@ -32,6 +32,14 @@ Các kiểu chữ hỗ trợ (`pattern`):
 - `bold-right-stack`: Khối chữ căn phải.
 - `arc-ring`: Vòng tròn chữ bao quanh khung hình (vàng trên, trắng dưới).
 - `square-frame-rapid`: Khung vuông xoay chữ 4 cạnh + chữ tâm đổi nhịp nhanh theo giọng đọc.
+- `typewriter-journal`: Hiệu ứng gõ nhật ký từng chữ trên nền mờ kèm gạch chân vàng ở cụm từ khóa.
+- `cinema-letterbox-quote`: Thanh đen điện ảnh 2.39:1 trên/dưới + phụ đề trích dẫn nghiêng cổ điển.
+- `floating-scatter`: Suy nghĩ/cụm từ trôi mờ ở hậu cảnh + từ khóa trọng tâm sắc nét ở giữa.
+- `highlight-sweep`: Bút dạ quang vàng quét sáng mượt ngang cụm từ khóa trong câu văn dài.
+
+**Chủ đề (`theme`) & Giọng đọc liền mạch (`narrationMode`):**
+- Hỗ trợ 3 bảng màu trong `episode.json`: `"vintage-teal"`, `"sepia-cinema"`, `"midnight-indigo"` (kèm tùy chỉnh `brand` riêng theo từng tập).
+- Đặt `"narrationMode": "continuous"` để đọc liền mạch **1 lần duy nhất** cả đoạn tâm sự dài qua Vibi.Pro (`export_transcript: true`) kèm thẻ ngắt nhịp tự nhiên (`pauseBeforeSec` -> `<#0.35#>`), giúp giọng văn mượt mà như thu trực tiếp mà vẫn khớp khung chữ theo SRT từng mili-giây.
 
 ### Bước 2: Tự động tìm hình ảnh / video B-roll
 ```bash
@@ -47,7 +55,7 @@ Thứ tự ưu tiên nguồn sạch bản quyền:
 ```bash
 npm run tts -- --episode <slug>
 ```
-Hệ thống sẽ gọi từng beat tới `api.vibi.pro` (giọng `f9cfb4f0-a9dc-4961-a7dd-8642525755f3`), tự cắt khoảng lặng thừa, ghép khoảng thở cảm xúc, chuẩn hóa độ lớn `-11 LUFS / -1.0 dBFS` và xuất `timeline.json`. *(File `.mp3` từng beat được cache lại để không tốn credit khi bạn chỉ sửa câu khác).*
+Hệ thống sẽ gọi `api.vibi.pro` (giọng `f9cfb4f0-a9dc-4961-a7dd-8642525755f3`), tự căn chỉnh `timeline.json` từ SRT (khi dùng `continuous`) hoặc cắt khoảng lặng từng beat, chuẩn hóa độ lớn `-11 LUFS / -1.0 dBFS` và xuất `voice_master.m4a`. *(Audio đã tạo được cache lại để không tốn credit khi chỉnh sửa các phần khác).*
 
 ### Bước 4: Render video Full HD (giọng sạch)
 ```bash

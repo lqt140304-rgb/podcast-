@@ -34,15 +34,15 @@ async function main() {
   const episodeJson = JSON.parse(await fs.readFile(path.join(epDir, 'episode.json'), 'utf8'));
   const timelineJson = JSON.parse(await fs.readFile(path.join(epDir, 'timeline.json'), 'utf8'));
 
-  const tmpDir = path.join(rootDir, 'tmp');
+  // Per-episode isolated tmp dir so parallel renders never collide
+  const tmpDir = path.join(rootDir, 'tmp', episode);
   await fs.mkdir(tmpDir, { recursive: true });
-  const propsPath = path.join(tmpDir, `${episode}_props.json`);
+  const propsPath = path.join(tmpDir, 'props.json');
   await fs.writeFile(propsPath, JSON.stringify({ episode: episodeJson, timeline: timelineJson }));
 
   await fs.mkdir(path.join(rootDir, 'out'), { recursive: true });
 
   if (stillFrames.length > 0) {
-    // Bundle once so rendering multiple QA stills takes seconds instead of re-bundling per frame
     const bundleDir = path.join(tmpDir, 'remotion_bundle');
     const bundleRes = spawnSync(
       'npx',
@@ -55,7 +55,7 @@ async function main() {
       const stillOut =
         stillFrames.length === 1 && out
           ? path.resolve(rootDir, out)
-          : path.join(tmpDir, `${episode}_frame_${String(f).padStart(4, '0')}.png`);
+          : path.join(tmpDir, `frame_${String(f).padStart(4, '0')}.png`);
       const res = spawnSync(
         'npx',
         [
@@ -93,6 +93,7 @@ async function main() {
       '--pixel-format=yuv420p',
       '--audio-codec=aac',
       '--audio-bitrate=192k',
+      '--concurrency=2',
     ],
     { stdio: 'inherit' }
   );
